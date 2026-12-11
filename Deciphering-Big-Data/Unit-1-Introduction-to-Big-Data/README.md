@@ -70,8 +70,9 @@ The following evidence is available:
 - [Initial Discussion Post - Unit 1](Collaborative-Discussion-1/Initial-Post.md)
 - [Peer Response 1 - Unit 2](Collaborative-Discussion-1/Peer-Response-1.md)
 - [Peer Response 2 - Unit 2](Collaborative-Discussion-1/Peer-Response-2.md)
+- [Summary Post - Unit 3](Collaborative-Discussion-1/Summary-Post.md)
 
-The peer responses are included here to maintain continuity across the collaborative discussion covering Units 1 to 3.
+The peer responses and summary post are included here to maintain continuity across the collaborative discussion covering Units 1 to 3.
 
 ## Critical Reflection
 
