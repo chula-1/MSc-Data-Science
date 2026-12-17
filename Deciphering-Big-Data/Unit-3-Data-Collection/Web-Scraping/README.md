@@ -58,6 +58,47 @@ The application successfully extracted five relevant text passages associated wi
 
 The extracted information was exported into JSON format, demonstrating how unstructured web-based information can be transformed into a reusable semi-structured data format.
 
+
+### Extraction Summary
+
+| Attribute | Result |
+|---|---|
+| Data Source | Wikipedia |
+| Search Keyword | Data Scientist |
+| Extraction Date | 16 December 2026 |
+| Collection Method | Automated HTTP request |
+| Parsing Method | Beautiful Soup HTML parsing |
+| Filtering Method | Case-insensitive keyword matching |
+| Total Extracted Passages | 5 |
+| Output Format | JSON |
+| Execution Status | Successful |
+
+The generated JSON file incorporated both the extracted textual information and associated metadata, including the source URL, search keyword, extraction timestamp and total number of results.
+
+The inclusion of metadata improves data traceability and supports reproducibility, transparency and subsequent validation of the automated data collection process. However, changes to the original web page may affect the results of future executions.
+
+
+## Reproducing the Practical Activity
+
+The web scraping application can be reproduced within a Python development environment.
+
+### Install Required Dependencies
+
+```bash
+pip install requests beautifulsoup4
+```
+
+### Execute the Application
+
+```bash
+python web_scraper.py
+```
+
+The application retrieves the specified web page, extracts paragraphs containing the selected keyword and generates the `data_scientist_results.json` file.
+
+The number and content of extracted passages may vary over time because the original website is subject to continuous modification.
+
+
 ## Portfolio Evidence
 
 | Evidence | Description |
@@ -105,6 +146,21 @@ Within the engineering consulting environment, automated web data collection can
 
 However, professional implementations require appropriate governance, validation and monitoring mechanisms to ensure that collected information remains reliable, legally appropriate and suitable for its intended purpose.
 
+
+## Module Wiki Contribution and Collaborative Engagement
+
+The findings of the practical activity were published in the University of Essex Online Module Wiki under the title:
+
+**Web Scraping and Structured Data Extraction Using Python**
+
+The contribution documented the methodology, practical findings, critical evaluation and ethical considerations associated with automated web-based data collection.
+
+Publishing the findings provided an opportunity to contribute to the collective learning environment and share practical knowledge with fellow students.
+
+However, at the time of reviewing the Module Wiki on 17 December 2026, no other student contributions relating to this practical activity were identified. Consequently, there was no opportunity to provide peer feedback.
+
+This limitation is acknowledged to ensure that the portfolio accurately reflects the collaborative activities undertaken.
+
 ## Skills Developed
 
 - Python programming.
@@ -121,8 +177,24 @@ However, professional implementations require appropriate governance, validation
 
 - Python Software Foundation. Python Documentation. Available at: https://docs.python.org/3/
 - Requests. Requests Documentation. Available at: https://requests.readthedocs.io/
-- Beautiful Soup. Beautiful Soup Documentation. Available at: https://www.crummy.com/software/BeautifulSoup/bs4/doc/
-- Wikipedia. Available at: https://www.wikipedia.org/
+- Beautiful Soup. Beautiful Soup Documentation. Available at: https://www.crummy.com/software/BeautifulSoup/bs4/doc/  
+- Wikipedia contributors (2026) *Data science*. Available at: https://en.wikipedia.org/wiki/Data_scientist (Accessed: 16 December 2026).
+
+
+### Data Source Attribution
+
+The textual passages contained in the generated JSON file originate from Wikipedia contributors and have been extracted for educational and academic purposes.
+
+Source: https://en.wikipedia.org/wiki/Data_scientist
+
+Article history and contributor attribution: https://en.wikipedia.org/w/index.php?title=Data_science&action=history
+
+Wikipedia text is generally available under the Creative Commons Attribution-ShareAlike 4.0 International Licence, subject to applicable exceptions.
+
+Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+The extracted content has been reformatted into JSON and is not presented as original authored material.
+
 
 ## Navigation
 
