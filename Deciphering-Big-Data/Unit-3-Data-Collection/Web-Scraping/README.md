@@ -101,12 +101,22 @@ The number and content of extracted passages may vary over time because the orig
 
 ## Portfolio Evidence
 
+The following technical and academic artefacts provide supporting evidence of the practical implementation, extraction results, reproducibility and collaborative learning undertaken during this activity.
+
 | Evidence | Description |
 |---|---|
-| [Python Source Code](web_scraping.py) | Application developed for automated information extraction |
-| [JSON Results](scraped_data.json) | Extracted information and associated metadata |
-| [Module Wiki Contribution](Module-Wiki-Contribution.md) | Academic contribution documenting the practical activity |
-| [Execution Evidence](Evidence/) | Screenshots demonstrating practical implementation and results |
+| [Python Source Code](web_scraper.py) | Python application developed for automated web-based information extraction. |
+| [JSON Results](data_scientist_results.json) | Original extracted information and associated metadata. |
+| [Original Extraction Results](Evidence/data_scientist_results_original.json) | Original extraction conducted on 16 December 2026. |
+| [Verification Extraction Results](Evidence/data_scientist_results_verification.json) | Subsequent extraction conducted on 17 December 2026 to verify reproducibility. |
+| [Python Implementation Evidence](Evidence/python_source_code.pdf) | Visual documentation of the Python source code. |
+| [Execution Evidence](Evidence/python_execution_results.png) | Terminal evidence demonstrating successful application execution. |
+| [JSON Output Evidence](Evidence/json_output_evidence.pdf) | Visual documentation of the extracted information and associated metadata. |
+| [Module Wiki Contribution](Evidence/module_wiki_contribution.pdf) | Evidence of the academic contribution published on the University of Essex Online Module Wiki. |
+| [Complete Evidence Register](Evidence/README.md) | Comprehensive register of supporting technical and academic evidence. |
+
+The original and verification results have been retained separately to support reproducibility, transparency, data traceability and academic integrity.
+
 
 ## Critical Evaluation
 
