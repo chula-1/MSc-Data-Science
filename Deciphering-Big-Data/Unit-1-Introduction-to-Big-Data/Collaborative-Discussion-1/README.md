@@ -13,9 +13,9 @@ All academic contributions associated with Collaborative Discussion 1 have been 
 | Unit | Academic Activity | Status |
 | --- | --- | --- |
 | Unit 1 | [Initial Discussion Post](Initial-Post.md) | Completed |
-| Unit 2 | [Peer Response 1](Peer-Response-1.md) | Completed |
-| Unit 2 | [Peer Response 2](Peer-Response-2.md) | Completed |
-| Unit 3 | [Summary Post](Summary-Post.md) | Completed |
+| Unit 2 | [Peer Response 1](../../Unit-2-Data-Types-and-Formats/Collaborative-Discussion-1/Peer-Response-1.md) | Completed |
+| Unit 2 | [Peer Response 2](../../Unit-2-Data-Types-and-Formats/Collaborative-Discussion-1/Peer-Response-2.md) | Completed |
+| Unit 3 | [Summary Post](../../Unit-3-Data-Collection/Collaborative-Discussion-1/Summary-Post.md) | Completed |
 
 ## Key Themes
 
@@ -63,9 +63,9 @@ Academic references are documented within the individual discussion contribution
 
 ## Navigation
 
-- [Initial Discussion Post](Initial-Post.md)
-- [Peer Response 1](Peer-Response-1.md)
-- [Peer Response 2](Peer-Response-2.md)
-- [Summary Post](Summary-Post.md)
+- [Initial Discussion Post - Unit 1](Initial-Post.md)
+- [Peer Response 1 - Unit 2](../../Unit-2-Data-Types-and-Formats/Collaborative-Discussion-1/Peer-Response-1.md)
+- [Peer Response 2 - Unit 2](../../Unit-2-Data-Types-and-Formats/Collaborative-Discussion-1/Peer-Response-2.md)
+- [Summary Post - Unit 3](../../Unit-3-Data-Collection/Collaborative-Discussion-1/Summary-Post.md)
 - [Return to Unit 1](../README.md)
 - [Return to Deciphering Big Data Module](../../README.md)
