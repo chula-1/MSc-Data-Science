@@ -74,7 +74,6 @@ The following evidence is available:
 
 The peer responses and summary post are linked from their respective units to maintain continuity across the collaborative discussion covering Units 1 to 3.
 
-The peer responses and summary post are included here to maintain continuity across the collaborative discussion covering Units 1 to 3.
 
 ## Critical Reflection
 
