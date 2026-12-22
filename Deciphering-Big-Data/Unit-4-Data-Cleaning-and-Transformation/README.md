@@ -124,9 +124,7 @@ The assessment result demonstrated a strong understanding of the programming con
 
 ## Portfolio Evidence
 
-| Evidence | Description |
-| --- | --- |
-| [Data Management Pipeline Test Result](Evidence/data_management_pipeline_test.png) | Evidence of successful assessment completion with a grade of 100% |
+Screenshots of the questions and answers are uploaded in the evidence folder.
 
 ## Critical Reflection
 
