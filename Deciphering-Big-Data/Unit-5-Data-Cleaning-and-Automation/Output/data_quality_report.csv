@@ -1,0 +1,11 @@
+Metric,Result
+Original records,17585
+Cleaned records,17585
+Invalid records removed,0
+Duplicate records removed,0
+Remaining missing values,0
+Remaining exact duplicates,0
+Unique country labels,12
+Unique indicators,36
+Numbered country label records,546
+Potentially conflicting records,0
