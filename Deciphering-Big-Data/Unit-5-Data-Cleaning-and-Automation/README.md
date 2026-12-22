@@ -211,45 +211,84 @@ Nevertheless, automated processes should incorporate validation controls, docume
 
 ## 11. Reproducing the Analysis
 
-Install the required Python libraries:
+### Step 1 – Install Python Dependencies
+
+Python 3.12.9 was used during the development and execution
+of this practical activity.
+
+From the Unit 5 directory, install the required Python
+libraries using the provided requirements file:
 
 ```bash
-python -m pip install pandas numpy matplotlib
+python -m pip install -r requirements.txt
 ```
 
-Obtain the original dataset from the identified source and place it in the Data directory as:
+### Step 2 – Obtain the Original Dataset
+
+Obtain the original Ebola dataset from the source documented
+in the [Data directory](Data/README.md).
+
+Save the original dataset using the following filename:
 
 ```text
 Data/ebola_2014_2016_raw.csv
 ```
 
-Execute the automated cleaning script from the Unit 5 directory:
+The original dataset has not been included in this repository
+pending independent verification of redistribution permissions.
+
+### Step 3 – Execute Automated Data Cleaning
 
 ```bash
 python Code/ebola_data_cleaning.py
 ```
 
-Execute the exploratory analysis script:
+### Step 4 – Execute Exploratory Data Analysis
 
 ```bash
 python Code/ebola_data_analysis.py
 ```
 
-The processed datasets, quality reports and visualisations are generated in the Output directory.
+### Step 5 – Review Generated Outputs
+
+The processed dataset, data quality reports, exception reports
+and analytical visualisations are automatically generated in
+the [Output directory](Output/).
+
+Further implementation details are available in the
+[Code documentation](Code/README.md).
 
 ## 12. Portfolio Evidence
 
-The portfolio is intended to include:
+The following resources provide supporting evidence of the
+practical implementation, analytical findings and critical
+evaluation undertaken during Unit 5.
 
-- Python source code.
-- Initial data investigation evidence.
-- Automated data cleaning evidence.
-- Final data quality assessment.
-- Exploratory data analysis results.
-- Generated visualisations.
-- Academic assessment report.
+| Portfolio Component | Description | Resource |
+|---|---|---|
+| Python Source Code | Automated cleaning and exploratory analysis scripts | [Code](Code/) |
+| Data Documentation | Dataset characteristics, provenance and source references | [Data](Data/) |
+| Practical Evidence | Screenshots demonstrating implementation and successful execution | [Evidence](Evidence/) |
+| Analytical Outputs | Generated datasets, quality reports and visualisations | [Output](Output/) |
+| Python Dependencies | Libraries required to reproduce the analysis | [requirements.txt](requirements.txt) |
+| Academic Assessment | Detailed academic analysis and critical reflection | [Assessment PDF](Unit_5_Ebola_Assessment.pdf) |
 
-The assessment report is available here once uploaded:
+### Python Implementation
+
+- [Automated Data Cleaning](Code/ebola_data_cleaning.py)
+- [Exploratory Data Analysis](Code/ebola_data_analysis.py)
+
+### Data Quality and Analytical Results
+
+- [Data Quality Report](Output/data_quality_report.csv)
+- [Country Label Summary](Output/country_label_summary.csv)
+- [Country Labels Requiring Review](Output/country_labels_for_review.csv)
+- [Latest Cumulative Cases](Output/latest_cumulative_cases.csv)
+- [Latest Cumulative Deaths](Output/latest_cumulative_deaths.csv)
+
+### Academic Assessment
+
+The complete academic assessment is available below:
 
 [Unit 5 – Ebola Data Cleaning and Automation Assessment](Unit_5_Ebola_Assessment.pdf)
 
@@ -262,6 +301,16 @@ In particular, the investigation demonstrated that data cleaning extends beyond 
 Furthermore, developing separate cleaning and analytical scripts reinforced the importance of modular programming, reproducibility and maintainability.
 
 From a professional perspective, these principles provide a foundation for developing scalable and reliable enterprise data processing solutions.
+
+A key limitation of the implemented workflow is that structural
+validation cannot independently establish the semantic accuracy
+of epidemiological observations. Future improvements could
+incorporate automated unit testing, schema validation, anomaly
+detection and independent verification against authoritative
+data sources. These enhancements would strengthen the reliability,
+scalability and governance of automated data processing pipelines
+while reducing the risks associated with unsupported transformation
+decisions.
 
 ## 14. Conclusion
 
@@ -283,6 +332,9 @@ The resulting analysis illustrates how automated processing and critical evaluat
 
 - Matplotlib Development Team (n.d.) *Matplotlib Documentation*. Available at: https://matplotlib.org/stable/
 
+- NumPy Developers (n.d.) *NumPy Documentation*. Available at: https://numpy.org/doc/
+
+- Python Software Foundation (n.d.) *Python 3.12 Documentation*. Available at: https://docs.python.org/3.12/
 ---
 
 **University of Essex Online | MSc Data Science | Deciphering Big Data | Unit 5**
