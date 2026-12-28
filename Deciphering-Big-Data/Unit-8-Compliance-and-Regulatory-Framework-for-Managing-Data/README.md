@@ -57,6 +57,8 @@ The initial post was submitted to the University of Essex Online collaborative d
 
 ![Initial Post Submission Evidence](Evidence/01_Initial_Post.png)
 
+---
+
 ## 6. Reflective Learning
 
 This activity strengthened my understanding of the relationship between regulatory compliance, information security and responsible data management.
