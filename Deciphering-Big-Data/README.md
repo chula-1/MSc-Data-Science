@@ -30,7 +30,7 @@ Furthermore, it demonstrates the application of contemporary data science techno
 | Unit 5 | Data Cleaning and Automation | [View Unit 5](./Unit-5-Data-Cleaning-and-Automation/) |
 | Unit 6 | Database Design and Normalisation | [View Unit 6](./Unit-6-Database-Design-and-Normalisation/) |
 | Unit 7 | Database Normalisation and Relational Database Implementation | [View Unit 7](./Unit-7-Database-Normalisation-and-Relational-Database-Implementation/) |
-
+| Unit 8 | Compliance and Regulatory Framework for Managing Data | [View Unit 8](./Unit-8-Compliance-and-Regulatory-Framework-for-Managing-Data/) |
 ---
 
 ## 3. Summary of Learning Activities
@@ -77,6 +77,25 @@ The activity included:
 
 The implementation demonstrated the practical application of relational database principles to improve data consistency, reduce redundancy and maintain structural integrity.
 
+### Unit 8 – Compliance and Regulatory Framework for Managing Data
+
+Exploration of regulatory frameworks governing the collection, processing, storage and protection of personal information, with particular emphasis on information security, regulatory compliance and organisational accountability.
+
+The activity included:
+
+- Comparative analysis of the European Union's GDPR and South Africa's POPIA.
+- Examination of regulatory data breach notification requirements.
+- Investigation of regulatory exemptions and information security obligations.
+- Critical evaluation of the 2022 Dis-Chem data breach.
+- Exploration of third-party data protection responsibilities.
+- Examination of ISO/IEC 27001:2022 information security standards.
+- Identification of practical security safeguards applicable to data science workflows.
+- Participation in Collaborative Discussion 2.
+- Documentation of academic submission evidence and reflective learning.
+
+The activity reinforced the importance of integrating regulatory compliance, proactive risk management and information security throughout the data processing lifecycle.
+
+
 ---
 
 ## 4. Technologies and Tools
@@ -117,6 +136,13 @@ The learning activities documented in this portfolio demonstrate the development
 - Reproducible technical workflows.
 - Version control and technical documentation.
 - Responsible and ethical information management.
+- Data protection and regulatory compliance.
+- Comparative analysis of GDPR and POPIA.
+- Information security and risk management.
+- Regulatory data breach notification requirements.
+- Third-party data protection and organisational accountability.
+- Understanding of ISO/IEC 27001:2022 information security standards.
+- Integration of privacy and security principles into data science workflows.
 
 ---
 
@@ -132,7 +158,7 @@ Collaborative assessment submissions, confidential information and restricted ac
 
 ## 7. Critical Reflection
 
-The learning activities undertaken throughout Units 1–7 have strengthened my understanding of the relationship between data collection, data quality, automation and database architecture.
+The learning activities undertaken throughout Units 1–8 have strengthened my understanding of the relationship between data collection, data quality, automation, database architecture, regulatory compliance and information security.
 
 Initially, the module established the theoretical foundations of big data and information management. Subsequent practical activities demonstrated how these concepts can be applied through automated data processing, structured storage and relational database implementation.
 
@@ -141,6 +167,8 @@ In particular, the database normalisation and validation activities reinforced t
 Furthermore, the use of GitHub has strengthened my understanding of reproducibility, version control and transparent technical documentation.
 
 These competencies are relevant to both academic research and professional data science environments, where reliable data infrastructure provides an essential foundation for advanced analytics, machine learning and informed decision-making.
+
+Furthermore, the regulatory frameworks explored in Unit 8 extended my understanding of responsible data management beyond technical implementation. Comparing GDPR and POPIA highlighted the importance of organisational accountability, risk-based security safeguards and regulatory compliance. The Dis-Chem case study reinforced the significance of third-party risk management and continuous security oversight. These considerations demonstrate that effective data science requires not only reliable data infrastructure but also appropriate governance, privacy protection and ethical information management.
 
 ---
 
@@ -155,6 +183,7 @@ These competencies are relevant to both academic research and professional data 
 | Unit 5 | Completed |
 | Unit 6 | Completed |
 | Unit 7 | Completed |
+| Unit 8 | Completed |
 
 This portfolio will continue to be updated as subsequent units and learning activities are completed.
 
