@@ -193,10 +193,10 @@ The following evidence documents participation in Collaborative Discussion 2 thr
 
 | Evidence | Submission Date | Supporting Documentation |
 |---|---|---|
-| Peer Response 1 – GDPR and Eswatini | 2 January 2027 | Evidence pending upload |
-| Peer Response 2 – GDPR and Brazil | 2 January 2027 | Evidence pending upload |
+| Peer Response 1 – GDPR and Eswatini | 2 January 2027 | [View Peer Response 1 Evidence](Evidence/01_Peer_Response_1.png) |
+| Peer Response 2 – GDPR and Brazil | 2 January 2027 | [View Peer Response 2 Evidence](Evidence/02_Peer_Response_2.png) |
 
-The supporting screenshots demonstrate the successful submission of both peer responses.
+The supporting screenshots demonstrate the successful submission of both peer responses through the University of Essex Online learning platform.
 
 ---
 
@@ -256,7 +256,7 @@ Microsoft (2025) *Big data architectures*. Available at: https://learn.microsoft
 | Big Data Architecture Evaluation | Documented |
 | Collaborative Discussion – Peer Response 1 | Submitted |
 | Collaborative Discussion – Peer Response 2 | Submitted |
-| Academic Submission Evidence | Captured – Pending Upload |
+| Academic Submission Evidence | Uploaded and Documented |
 | Critical Reflection | Documented |
 
 ---
