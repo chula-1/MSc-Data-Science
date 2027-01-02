@@ -13,7 +13,7 @@
 
 This repository documents my academic learning, practical activities, collaborative discussions, technical implementations and critical reflections throughout the Deciphering Big Data module.
 
-The portfolio demonstrates the progressive development of theoretical knowledge and practical competencies in data collection, data management, data quality, automation, relational database design and database normalisation.
+The portfolio demonstrates the progressive development of theoretical knowledge and practical competencies in data collection, data management, data quality, automation, relational database design, database normalisation, regulatory compliance, database management systems and distributed big data architectures.
 
 Furthermore, it demonstrates the application of contemporary data science technologies to practical data management challenges, with particular emphasis on reproducibility, data integrity, responsible information management and analytical readiness.
 
@@ -31,6 +31,7 @@ Furthermore, it demonstrates the application of contemporary data science techno
 | Unit 6 | Database Design and Normalisation | [View Unit 6](./Unit-6-Database-Design-and-Normalisation/) |
 | Unit 7 | Database Normalisation and Relational Database Implementation | [View Unit 7](./Unit-7-Database-Normalisation-and-Relational-Database-Implementation/) |
 | Unit 8 | Compliance and Regulatory Framework for Managing Data | [View Unit 8](./Unit-8-Compliance-and-Regulatory-Framework-for-Managing-Data/) |
+| Unit 9 | Database Management Systems (DBMS) and Models | [View Unit 9](./Unit-9-Database-Management-Systems-and-Models/) |
 ---
 
 ## 3. Summary of Learning Activities
@@ -95,6 +96,27 @@ The activity included:
 
 The activity reinforced the importance of integrating regulatory compliance, proactive risk management and information security throughout the data processing lifecycle.
 
+### Unit 9 – Database Management Systems (DBMS) and Models
+
+Exploration of database management systems, relational and non-relational database models, distributed data processing and modern big data architectures, with particular emphasis on scalability, information security, data governance and regulatory compliance.
+
+The activity included:
+
+- Comparative evaluation of relational and non-relational database models.
+- Examination of flat files, object-oriented databases, data warehouses and data lakes.
+- Investigation of modern big data architectural components.
+- Conceptual big data architecture modelling.
+- Examination of batch and stream processing approaches.
+- Evaluation of distributed data storage and processing environments.
+- Investigation of database security and role-based access controls.
+- Examination of data lineage, traceability and information lifecycle management.
+- Comparative discussion of GDPR and Eswatini's Data Protection Act.
+- Comparative discussion of GDPR and Brazil's LGPD.
+- Completion of two peer responses for Collaborative Discussion 2.
+- Documentation of academic submission evidence and critical reflection.
+
+The activity strengthened my understanding of the relationship between database architecture, analytical scalability, information security and regulatory accountability. It further demonstrated the importance of incorporating data protection and governance principles throughout the design and operation of distributed analytical environments.
+
 
 ---
 
@@ -113,6 +135,7 @@ The activity reinforced the importance of integrating regulatory compliance, pro
 | Visual Studio Code | Source code development and documentation |
 | GitHub | Version control, technical documentation and e-portfolio management |
 | Markdown | Structured academic and technical documentation |
+| Mermaid | Conceptual database and big data architecture visualisation |
 
 ---
 
@@ -143,6 +166,17 @@ The learning activities documented in this portfolio demonstrate the development
 - Third-party data protection and organisational accountability.
 - Understanding of ISO/IEC 27001:2022 information security standards.
 - Integration of privacy and security principles into data science workflows.
+- Comparative evaluation of database management systems and models.
+- Conceptual modelling of modern big data architectures.
+- Distributed data storage and processing concepts.
+- Batch and stream processing approaches.
+- Database security and role-based access management.
+- Data lineage and information traceability.
+- Information lifecycle and data retention management.
+- Evaluation of scalability, performance and architectural complexity.
+- Comparative analysis of international data protection frameworks.
+- Integration of data governance into distributed analytical architectures.
+- Critical evaluation of preventative technical security safeguards.
 
 ---
 
@@ -158,7 +192,7 @@ Collaborative assessment submissions, confidential information and restricted ac
 
 ## 7. Critical Reflection
 
-The learning activities undertaken throughout Units 1–8 have strengthened my understanding of the relationship between data collection, data quality, automation, database architecture, regulatory compliance and information security.
+The learning activities undertaken throughout Units 1–9 have strengthened my understanding of the relationship between data collection, data quality, automation, database architecture, distributed data processing, regulatory compliance and information security.
 
 Initially, the module established the theoretical foundations of big data and information management. Subsequent practical activities demonstrated how these concepts can be applied through automated data processing, structured storage and relational database implementation.
 
@@ -169,6 +203,14 @@ Furthermore, the use of GitHub has strengthened my understanding of reproducibil
 These competencies are relevant to both academic research and professional data science environments, where reliable data infrastructure provides an essential foundation for advanced analytics, machine learning and informed decision-making.
 
 Furthermore, the regulatory frameworks explored in Unit 8 extended my understanding of responsible data management beyond technical implementation. Comparing GDPR and POPIA highlighted the importance of organisational accountability, risk-based security safeguards and regulatory compliance. The Dis-Chem case study reinforced the significance of third-party risk management and continuous security oversight. These considerations demonstrate that effective data science requires not only reliable data infrastructure but also appropriate governance, privacy protection and ethical information management.
+
+Building upon these regulatory considerations, Unit 9 developed my understanding of database management systems and the architectural requirements of modern big data environments. Evaluating relational and non-relational database models demonstrated that architectural decisions should consider data characteristics, scalability, consistency, security and organisational requirements.
+
+Furthermore, examining distributed data architectures highlighted the challenges associated with managing information across multiple storage and processing environments. The collaborative discussions reinforced the importance of incorporating role-based access controls, automated auditing, data retention policies and data lineage mechanisms throughout the information lifecycle.
+
+Nevertheless, implementing these safeguards may introduce additional infrastructure costs and operational complexity. Consequently, effective database architecture requires a balance between analytical performance, scalability, information security and regulatory accountability.
+
+These insights are particularly relevant to my professional development in data science, where the reliability, scalability and security of information infrastructure directly influence the effectiveness of advanced analytics, machine learning and organisational decision-making.
 
 ---
 
@@ -184,6 +226,7 @@ Furthermore, the regulatory frameworks explored in Unit 8 extended my understand
 | Unit 6 | Completed |
 | Unit 7 | Completed |
 | Unit 8 | Completed |
+| Unit 9 | Completed |
 
 This portfolio will continue to be updated as subsequent units and learning activities are completed.
 
